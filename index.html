@@ -1228,7 +1228,13 @@
         animation: none !important;
       }
     }
-  </style>
+  
+/* Full-size choice cards fit within the pitch at every desktop coordinate. */
+@media(min-width:721px){
+ .pitch:not(.grid-pitch){min-height:680px}
+ .pitch:not(.grid-pitch) .choice-card{max-width:calc(100% - 16px)}
+}
+</style>
 </head>
 
 <body>
